@@ -1,0 +1,22 @@
+name: AIKonumBulucu
+options:
+  bundleIdPrefix: com.aikonumbulucu
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15.4"
+targets:
+  AIKonumBulucu:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aikonumbulucu.app
+        INFOPLIST_FILE: Sources/Info.plist
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: "NO"
